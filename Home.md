@@ -4,5 +4,5 @@ DISKURS 2018 - No Service invites us to re-check solidarity in a collective work
 
 Fork the Arts! invites you to appropriate GitHub for other purposes, making use of the platform for collaborate practices in the Arts.
 
-**We invite you to collaborate in this collective writing and Wiki editathon to discuss, propose, experiment on DISKURS 2018 Festival theme and questions.**
+We invite you to collaborate in this collective writing and Wiki editathon to discuss, propose, experiment on DISKURS 2018 Festival theme and questions.
 
