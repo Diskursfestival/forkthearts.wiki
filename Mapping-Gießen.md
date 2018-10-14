@@ -1,3 +1,3 @@
 Gießen, Germany 
 
-**# Open Art Spaces **
+**#Open Art Spaces**
