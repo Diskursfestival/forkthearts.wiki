@@ -1,2 +1,12 @@
-This site can be filled with ideas for evening events open for everyone: 
+This site can be filled with ideas open for everyone: 
 - KARAOKE
+- Writing songs
+- Change lyrics to existing songs
+- Robot making and catwalk 
+- Cooking together
+- Eating together
+- Watching a Film
+- Making a Film
+- Cuddling
+- Walking somewhere new
+- 
