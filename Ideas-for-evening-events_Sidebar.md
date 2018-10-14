@@ -7,6 +7,6 @@ This site can be filled with ideas open for everyone:
 - Eating together
 - Watching a Film
 - Making a Film
-- Cuddling
+- Consensual cuddling
 - Walking somewhere new
 - 
