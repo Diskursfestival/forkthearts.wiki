@@ -1,0 +1,2 @@
+This site can be filled with ideas for evening events:
+- KARAOKE
