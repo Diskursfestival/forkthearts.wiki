@@ -21,3 +21,6 @@ I asked for the bill in Italian.
 
 It reminded me of something which might work as a good anecdote of current diverse German culture. The child from a family of refugees that had arrived for already a couple of years to Germany was asked if they enjoy any particular German food. 
 They gleefully answered: "spaghetti bolognese". 
+
+
+_[Beautiful part of the local forest](https://www.openstreetmap.org/?mlat=50.5644&mlon=8.6679#map=16/50.5643/8.6659)_
