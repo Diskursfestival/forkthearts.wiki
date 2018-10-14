@@ -65,5 +65,5 @@
 [WRO Biennale](http://wrocenter.pl/en/biennale-wro/)
 
 
-### Collections calls for application:
+### Sites collection calls for application:
 * https://callforkunst.de/
