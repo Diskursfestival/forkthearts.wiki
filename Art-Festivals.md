@@ -10,6 +10,8 @@
 
 [Hungry Eyes Film Festival / Experimental Film Festival in Gießen](https://hungryeyesfestival.tumblr.com/)
 
+[Zeitzeug - yearly performing arts festival in Bochum](https://zeitzeug.net/)
+
 [BUZZCUT](https://glasgowbuzzcut.wordpress.com/)
 
 [Kyoto Experiment](https://kyoto-ex.jp/2018/)
