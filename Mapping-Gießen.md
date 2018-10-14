@@ -23,4 +23,8 @@ It reminded me of something which might work as a good anecdote of current diver
 They gleefully answered: "spaghetti bolognese". 
 
 
-_[Beautiful part of the local forest](https://www.openstreetmap.org/?mlat=50.5644&mlon=8.6679#map=16/50.5643/8.6659)_
+### Other places
+
+[Beautiful part of the local forest](https://www.openstreetmap.org/?mlat=50.5644&mlon=8.6679#map=16/50.5643/8.6659)
+
+[Kiosk open at night](https://www.openstreetmap.org/search?query=gie%C3%9Fen#map=15/50.5808/8.6765)
