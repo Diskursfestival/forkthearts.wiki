@@ -12,6 +12,8 @@
 
 [BUZZCUT](https://glasgowbuzzcut.wordpress.com/)
 
+[Kyoto Experiment](https://kyoto-ex.jp/2018/)
+
 [xCoAx - Computation, Communication, Aesthetics & X](http://xcoax.org/)
 
 [Vector](http://vectorfestival.org/)
