@@ -9,7 +9,7 @@ I'd love to buy some new clothes.
 I'd love to invest in what's local. 
 
 What's local? How do you define local?
-
+What's local? - Wikipedia is not giving a clear answer: https://en.wikipedia.org/wiki/Local
 Maybe a second hand store is more local than a farmer's market. 
 
 So far though I've only managed to visit the local pizza place called [Pizza Pie](https://www.tripadvisor.com/Restaurant_Review-g198580-d2015968-Reviews-Pizza_Pie-Giessen_Hesse.html) on Licherstrasse 57 where I had a portion of taggliatelle with scalopini and funghi porcini, while the kitchen staff was having lunch at another table. I wasn't the only guest. But at lunchtime on a Sunday it wasn't that busy, so they managed to squeeze in their lunch alongside mine. The staff spoke a specific Italian dialect which I can't place, but I can distinguish as a dialect, but also, and of course, an adapted form of German.
