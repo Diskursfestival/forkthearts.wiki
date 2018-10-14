@@ -69,3 +69,4 @@
 
 ### Sites collection calls for application:
 * https://callforkunst.de/
+* <https://www.artsadmin.co.uk/resources/e-digest>
