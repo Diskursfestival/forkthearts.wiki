@@ -15,5 +15,7 @@
 [Curator Space](https://www.curatorspace.com/opportunities/detail/curatorspace-member-bursary/2576)
 
 **Countries**
+
 [Austria](https://grants.at/en/)
+
 [Germany - DAAD](https://www.daad.de/deutschland/stipendium/musik-kunst/en/)
